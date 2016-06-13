@@ -1,4 +1,4 @@
 Welcome to the Windows-universal-samples wiki!
 
-hi this is paul
-Hi Paul
+hi this is paulbot
+Hi PaulBot
